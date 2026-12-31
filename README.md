@@ -1,5 +1,9 @@
 # Fix My Spelling
 
+<!-- series -->
+*Project 4 of 20 in my NLP from scratch series. Previous: [Build a Search Engine](https://github.com/bhargav0823aus-rgb/build-a-search-engine) · next: [Predict the Next Word](https://github.com/bhargav0823aus-rgb/predict-the-next-word)*
+<!-- /series -->
+
 When you see *thier*, you know it means *their*. You are quietly combining two facts: *their* is a very common word, and swapping two letters is an easy slip to make.
 
 This spell checker does the same sum. It is called a **noisy channel** model: imagine that the right word was sent down a bad phone line and came out garbled, then work backwards.
@@ -105,3 +109,44 @@ speller.correct("speling")    # 'spelling'
 - Peter Norvig, [*How to Write a Spelling Corrector*](https://norvig.com/spell-correct.html), for the text, the test files and the starting idea
 - Kernighan, Church and Gale, *A Spelling Correction Program Based on a Noisy Channel Model* (1990)
 - The deletion shortcut follows Wolf Garbe's SymSpell
+
+<!-- series -->
+## The whole series
+
+<details>
+<summary>All 20 projects</summary>
+
+**Text basics**
+
+1. [Cleaning Messy Text](https://github.com/bhargav0823aus-rgb/cleaning-messy-text): tokeniser, sentence splitter, stemmer
+2. [Three Ways to Split Words](https://github.com/bhargav0823aus-rgb/three-ways-to-split-words): BPE, WordPiece, Unigram
+3. [Build a Search Engine](https://github.com/bhargav0823aus-rgb/build-a-search-engine): inverted index, TF-IDF, BM25
+4. **Fix My Spelling**: edit distance, noisy channel (you are here)
+5. [Predict the Next Word](https://github.com/bhargav0823aus-rgb/predict-the-next-word): n-grams, Kneser-Ney
+
+**Classic machine learning**
+
+6. [Is This Spam?](https://github.com/bhargav0823aus-rgb/is-this-spam): Naive Bayes
+7. [Good Review, Bad Review](https://github.com/bhargav0823aus-rgb/good-review-bad-review): logistic regression
+8. [Name That Word Type](https://github.com/bhargav0823aus-rgb/name-that-word-type): hidden Markov model, Viterbi
+9. [Find the Names](https://github.com/bhargav0823aus-rgb/find-the-names): conditional random field
+10. [How Sentences Fit Together](https://github.com/bhargav0823aus-rgb/how-sentences-fit-together): dependency parser
+11. [What Is This About?](https://github.com/bhargav0823aus-rgb/what-is-this-about): LDA topic model
+12. [The Short Version](https://github.com/bhargav0823aus-rgb/the-short-version): TextRank, ROUGE
+
+**Neural networks**
+
+13. [Tiny Autograd](https://github.com/bhargav0823aus-rgb/tiny-autograd): automatic differentiation
+14. [Networks With Memory](https://github.com/bhargav0823aus-rgb/networks-with-memory): RNN, GRU, LSTM
+15. [Reading With Filters](https://github.com/bhargav0823aus-rgb/reading-with-filters): convolutional network
+16. [Translate With Attention](https://github.com/bhargav0823aus-rgb/translate-with-attention): seq2seq with attention, BLEU
+
+**Modern language models**
+
+17. [BERT in Miniature](https://github.com/bhargav0823aus-rgb/bert-in-miniature): masked language model
+18. [Fine-Tune With Less](https://github.com/bhargav0823aus-rgb/fine-tune-with-less): LoRA
+19. [Choosing the Next Word](https://github.com/bhargav0823aus-rgb/choosing-the-next-word): beam search, top-p, speculative decoding
+20. [Teach by Preference](https://github.com/bhargav0823aus-rgb/teach-by-preference): DPO
+
+</details>
+<!-- /series -->
