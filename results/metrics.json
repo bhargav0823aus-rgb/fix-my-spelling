@@ -1,0 +1,29 @@
+{
+  "words_in_dictionary": 29904,
+  "costs": {
+    "insert": 0.7,
+    "delete": 1.2,
+    "replace": 1.5,
+    "swap": 1.0,
+    "double": 0.5,
+    "vowel": 1.0,
+    "key": 1.0,
+    "first": 0.0
+  },
+  "strictness": 7.0,
+  "first_file": {
+    "typos": 270,
+    "simple": 0.7481,
+    "all_slips_equal": 0.7481,
+    "tuned": 0.8444
+  },
+  "second_file": {
+    "typos": 400,
+    "simple": 0.675,
+    "all_slips_equal": 0.675,
+    "tuned": 0.7425,
+    "answer_in_dictionary": 0.8925,
+    "answer_within_two_slips": 0.8425,
+    "in_top_3": 0.83
+  }
+}
