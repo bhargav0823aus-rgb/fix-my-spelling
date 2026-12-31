@@ -77,6 +77,12 @@ Costs were learned on one file of typos and tested on another.
 - **It ignores typos that are real words.** Type *latter* when you mean *later* and it sees nothing wrong. Fixing that needs the words around it.
 - **Common words can win unfairly.** *Plesent* becomes *present*, when the person meant *pleasant*.
 
+## Code map
+
+![Every file and function](docs/code-map.png)
+
+Each box is a file. Orange boxes are the ones you run, and arrows show which file uses which. **[Read the full guide](docs/CODE_MAP.md)** for what each of the 17 functions, classes and methods does, why it is there, and what uses it.
+
 ## Run it
 
 ```bash
