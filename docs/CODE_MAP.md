@@ -36,11 +36,11 @@ Picks the word the person most likely meant.
 | [`words()`](../src/speller/checker.py#L18) | Splits text into lower-case words | Used to build the dictionary from a large text | `Speller.__init__` |
 | [`shorten()`](../src/speller/checker.py#L22) | Lists every version of a word with up to two letters removed | Two similar words share a shortened form, which makes looking them up fast | `Speller.__init__`, `Speller.candidates` |
 | [`class Speller`](../src/speller/checker.py#L28) | Holds the word counts and the fast lookup table | Everything needed to correct a word | `main` in tune.py |
-| [`.__init__()`](../src/speller/checker.py#L29) | Counts the words and stores their shortened forms | Done once, so that each correction is quick |  |
-| [`.candidates()`](../src/speller/checker.py#L39) | Finds every known word within two slips | Only these need a proper score |  |
-| [`.simple()`](../src/speller/checker.py#L43) | Picks the most common word at the smallest distance | The baseline to beat |  |
-| [`.rank()`](../src/speller/checker.py#L50) | Scores each candidate by how common it is and how likely the slip is | This is the noisy-channel model |  |
-| [`.correct()`](../src/speller/checker.py#L61) | Returns the best candidate, or the word itself if it is known | The function you normally use |  |
+| [`.__init__()`](../src/speller/checker.py#L29) | Counts the words and stores their shortened forms | Done once, so that each correction is quick | runs when you create one |
+| [`.candidates()`](../src/speller/checker.py#L39) | Finds every known word within two slips | Only these need a proper score | `.simple()`, `.rank()` |
+| [`.simple()`](../src/speller/checker.py#L43) | Picks the most common word at the smallest distance | The baseline to beat | any code that has one |
+| [`.rank()`](../src/speller/checker.py#L50) | Scores each candidate by how common it is and how likely the slip is | This is the noisy-channel model | `.correct()` |
+| [`.correct()`](../src/speller/checker.py#L61) | Returns the best candidate, or the word itself if it is known | The function you normally use | any code that has one |
 
 ## tune.py
 
