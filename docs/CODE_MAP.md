@@ -1,4 +1,4 @@
-# Code map: Fix My Spelling
+# Code map: Spelling Correction Using Edit Distance
 
 Every file, class, method and function in this project: what it does, and why it is there.
 

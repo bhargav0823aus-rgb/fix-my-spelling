@@ -1,5 +1,5 @@
 [project]
-name = "fix-my-spelling"
+name = "spelling-correction-using-edit-distance"
 version = "0.1.0"
 description = "A spell checker built on edit distance and a noisy-channel model"
 requires-python = ">=3.10"

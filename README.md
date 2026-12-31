@@ -1,4 +1,4 @@
-# Fix My Spelling
+# Spelling Correction Using Edit Distance
 
 When you see *thier*, you know it means *their*. You are quietly combining two facts: *their* is a very common word, and swapping two letters is an easy slip to make.
 
